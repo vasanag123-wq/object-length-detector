@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+torchaudio
+opencv-python
+pillow
+numpy
+matplotlib
+ultralytics
